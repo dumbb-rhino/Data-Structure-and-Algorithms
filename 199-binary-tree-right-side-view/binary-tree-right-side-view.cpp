@@ -23,7 +23,7 @@ public:
         
         while(!qe.empty()){
             int a= qe.size();
-            vector<int>aa;
+            //vector<int>aa;
 
 
             for (int i=0;i<a;i++){
@@ -32,10 +32,11 @@ public:
                 if(b->left)qe.push(b->left);
                 if(b->right)qe.push(b->right);
                 qe.pop();
-                aa.push_back(b->val);
+                //aa.push_back(b->val);
+                if(i==a-1)ans.push_back(b->val);
                 
             }
-            ans.push_back(aa[a-1]);
+            //ans.push_back(aa[a-1]);
         }
         return ans;
        
